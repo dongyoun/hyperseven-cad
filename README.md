@@ -3,7 +3,7 @@
 도면부터 BIM까지, 하나의 모델로. DWG·SKP·3DM·IFC 파일을 오가던 작업을 한 화면에서 이어 가는 캐드입니다. 모든 기능을 무료로 씁니다. 하이퍼세븐(HyperSeven)은 하이퍼세븐랩스(HyperSeven Labs)의 제품입니다.
 
 - 홈페이지: https://hypersevenlabs.com/cad
-- 설치: 지금 판은 **1.7.0**입니다. 윈도우는 [Microsoft Store](https://apps.microsoft.com/detail/9N3V14L2F5MW)에서 받습니다(스토어는 심사를 거쳐 조금 늦게 새 판으로 바뀝니다). 맥(Apple Silicon·인텔)과 윈도우 .zip 은 이 저장소의 [Releases](../../releases)에 있습니다.
+- 설치: 지금 판은 **1.7.1**입니다. 윈도우는 [Microsoft Store](https://apps.microsoft.com/detail/9N3V14L2F5MW)에서 받습니다(스토어는 심사를 거쳐 조금 늦게 새 판으로 바뀝니다). 맥(Apple Silicon·인텔)과 윈도우 .zip 은 이 저장소의 [Releases](../../releases)에 있습니다.
 - 문의·버그 알리기: [Issues](../../issues), 또는 앱 안 **도움말 → 불편 신고(⌘⇧F)**
 - 회사·기관·단체 맞춤 도입, 후원·투자 문의: hypersevenlabs@gmail.com (자세히: https://hypersevenlabs.com/business)
 
@@ -29,9 +29,10 @@ claude mcp add hyperseven-cad -- "/Applications/HyperSeven CAD.app/Contents/MacO
 
 ## 문제·불편 알림
 
-앱은 처음 쓸 때 한 번 묻습니다. 오류가 나거나 막힌 순간(찾았는데 없는 명령, 바로 되돌린 명령 같은 것)을 **도면 내용 없이** 자동으로 알려도 되는지입니다.
-- 동의하면 판·운영체제·최근 명령 이름·오류 글(경로는 지움)·횟수만 보냅니다.
+오류가 나거나 막힌 순간(찾았는데 없는 명령, 바로 되돌린 명령 같은 것)은 **도면 내용 없이** 자동으로 알립니다. 처음부터 켜져 있고, 따로 묻지 않습니다.
+- 처음 실제로 보낼 때 화면 오른쪽 아래에 한 줄로 알리고, 그 자리에서 [보내는 내용]을 보거나 [끄기]를 누를 수 있습니다.
+- 판·운영체제·최근 명령 이름·오류 글(경로는 지움)·횟수만 보냅니다.
 - 도면 내용·파일 이름·경로는 보내지 않습니다.
-- 설정 → 일반 → 함께 고치기에서 언제든 끄고, 보내는 내용을 볼 수 있습니다.
+- 설정 → 일반 → 함께 고치기에서 언제든 끄고 켜며, 보내는 내용을 볼 수 있습니다. 끄면 보내지 않습니다.
 
 AutoCAD·Revit 은 Autodesk, SketchUp 은 Trimble, Rhino·Grasshopper 는 Robert McNeel & Associates, Archicad 는 Graphisoft 의 상표입니다. 하이퍼세븐 캐드는 이 회사들과 관계가 없습니다.
